@@ -3,9 +3,9 @@ To Do
 
 API Management
 --------------
-* Add target api level to `package.json`
-* Detect minimum API level per ABI by scanning NDK directory
-* Use `min(target api, minimum available)` as default API level
+* ~~Add target api level to `package.json`~~
+* ~~Detect minimum API level per ABI by scanning NDK directory~~
+* ~~Use `max(target api, minimum available)` as default API level~~
 * Don't just search for first available package matching API/ABI, but closest
 * Add installed API level to `hemroid/<pkg>.json`
 * Test to ensure installed API level <= target API in `check_install`
