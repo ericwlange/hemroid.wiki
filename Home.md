@@ -16,7 +16,7 @@ Package Management
 
 Commands
 --------
-~~* Add `remove` command to clean out all package files~~
+* ~~Add `remove` command to clean out all package files~~
 * Scan for dependent installed packages, fail if dependency exists
 * Enable override for dependency fail
 
