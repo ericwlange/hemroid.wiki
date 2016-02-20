@@ -22,7 +22,7 @@ Commands
 
 Dependencies (`install`)
 ----------------------
-* Generate list of unfulfilled dependencies in `install`
-* Note which dependencies are API mismatch vs. not installed
+* ~~Generate list of unfulfilled dependencies in `install`~~
+* ~~Note which dependencies are API mismatch vs. not installed~~
 * Notify and ask for confirmation to install/rebuild dependencies
-* Recursively build dependencies and install in sandbox
+* ~~Recursively build dependencies and install in sandbox~~
